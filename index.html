@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De Zuivere Religie · Links</title>
+<meta name="description" content="Volg De Zuivere Religie · Follow The Pure Religion · تابع الدين الصافي">
+<style>
+  :root {
+    --bg: #e4dfd4;
+    --kaart: #f2eee6;
+    --lijn: #d5cdbd;
+    --tekst: #0b1c1a;
+    --zacht: #5e6664;
+    --groen: #247a69;
+    --groen-donker: #17594c;
+    --wit: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1a18; --kaart: #172321; --lijn: #2a3a37; --tekst: #ece8de; --zacht: #9fb0ac; --groen: #3aa58f; --groen-donker: #2c8672; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--tekst);
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.45; min-height: 100vh;
+  }
+  main { max-width: 480px; margin: 0 auto; padding: 28px 16px 40px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; text-align: center; letter-spacing: .01em; }
+  .sub { color: var(--zacht); text-align: center; margin: 0 0 20px; font-size: .95rem; }
+  .talen { display: flex; gap: 8px; justify-content: center; margin-bottom: 22px; }
+  .talen button {
+    font: inherit; padding: 8px 18px; border-radius: 999px; border: 1px solid var(--lijn);
+    background: var(--kaart); color: var(--tekst); cursor: pointer; min-height: 44px;
+  }
+  .talen button[aria-pressed="true"] { background: var(--groen); border-color: var(--groen); color: var(--wit); }
+  .talen button:focus-visible, a.knop:focus-visible { outline: 3px solid var(--groen); outline-offset: 2px; }
+  h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--zacht); margin: 22px 4px 8px; font-weight: 600; }
+  [dir="rtl"] h2 { letter-spacing: 0; text-transform: none; font-size: .95rem; }
+  a.knop {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 14px 16px; margin-bottom: 8px; border-radius: 14px; text-decoration: none;
+    background: var(--kaart); border: 1px solid var(--lijn); color: var(--tekst); min-height: 52px;
+  }
+  a.knop:hover { border-color: var(--groen); }
+  a.knop .naam { font-weight: 600; }
+  a.knop .pijl { color: var(--groen); font-size: 1.1rem; }
+  a.hoofd { background: var(--groen); border-color: var(--groen); color: var(--wit); }
+  a.hoofd:hover { background: var(--groen-donker); border-color: var(--groen-donker); }
+  a.hoofd .pijl { color: var(--wit); }
+  [dir="rtl"] a.knop .pijl { transform: scaleX(-1); }
+  footer { text-align: center; color: var(--zacht); font-size: .85rem; margin-top: 26px; }
+  .tekst[hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="titel">De Zuivere Religie</h1>
+  <p class="sub" id="sub">Islamitische profijtjes in het Nederlands, Engels en Arabisch</p>
+
+  <div class="talen" role="group" aria-label="Taal / Language / اللغة">
+    <button type="button" data-taal="nl" aria-pressed="true">Nederlands</button>
+    <button type="button" data-taal="en" aria-pressed="false">English</button>
+    <button type="button" data-taal="ar" aria-pressed="false">العربية</button>
+  </div>
+
+  <section class="tekst" data-taal="nl">
+    <h2>WhatsApp-kanaal</h2>
+    <a class="knop hoofd" href="https://whatsapp.com/channel/0029Vb6nAClATRSoh3XUWs3n"><span class="naam">Volg op WhatsApp (Nederlands)</span><span class="pijl" aria-hidden="true">→</span></a>
+    <h2>Andere kanalen</h2>
+    <a class="knop" href="https://t.me/IReligie"><span class="naam">Telegram</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.instagram.com/ireligie/"><span class="naam">Instagram</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://x.com/IReligie"><span class="naam">X</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.facebook.com/AbuJouhaina/"><span class="naam">Facebook</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.youtube.com/@IslamDeZuivereReligie"><span class="naam">YouTube (lessen)</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.pinterest.com/aabujouhaina/"><span class="naam">Pinterest</span><span class="pijl" aria-hidden="true">→</span></a>
+  </section>
+
+  <section class="tekst" data-taal="en" hidden>
+    <h2>WhatsApp channel</h2>
+    <a class="knop hoofd" href="https://whatsapp.com/channel/0029VbC7F88EFeXoPcTzZ02v"><span class="naam">Follow on WhatsApp (English)</span><span class="pijl" aria-hidden="true">→</span></a>
+    <h2>Other channels</h2>
+    <a class="knop" href="https://t.me/IReligie"><span class="naam">Telegram</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.instagram.com/ireligie/"><span class="naam">Instagram</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://x.com/IReligie"><span class="naam">X</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.facebook.com/AbuJouhaina/"><span class="naam">Facebook</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.youtube.com/@IslamDeZuivereReligie"><span class="naam">YouTube (lessons)</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.pinterest.com/aabujouhaina/"><span class="naam">Pinterest</span><span class="pijl" aria-hidden="true">→</span></a>
+  </section>
+
+  <section class="tekst" data-taal="ar" dir="rtl" lang="ar" hidden>
+    <h2>قناة واتساب</h2>
+    <a class="knop hoofd" href="https://whatsapp.com/channel/0029VbBxYxl3bbV5JwZDF52X"><span class="naam">تابعنا على واتساب (العربية)</span><span class="pijl" aria-hidden="true">→</span></a>
+    <h2>قنواتنا الأخرى</h2>
+    <a class="knop" href="https://t.me/IReligie"><span class="naam">تيليجرام</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.instagram.com/ireligie/"><span class="naam">إنستجرام</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://x.com/IReligie"><span class="naam">إكس</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.facebook.com/AbuJouhaina/"><span class="naam">فيسبوك</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.youtube.com/@IslamDeZuivereReligie"><span class="naam">يوتيوب (الدروس)</span><span class="pijl" aria-hidden="true">→</span></a>
+    <a class="knop" href="https://www.pinterest.com/aabujouhaina/"><span class="naam">بنترست</span><span class="pijl" aria-hidden="true">→</span></a>
+  </section>
+
+  <footer>De Zuivere Religie · الدين الصافي · The Pure Religion</footer>
+</main>
+<script>
+  (function () {
+    var teksten = {
+      nl: ["De Zuivere Religie", "Islamitische profijtjes in het Nederlands, Engels en Arabisch"],
+      en: ["The Pure Religion", "Islamic benefits in Dutch, English and Arabic"],
+      ar: ["الدين الصافي", "فوائد إسلامية بالهولندية والإنجليزية والعربية"]
+    };
+    var knoppen = document.querySelectorAll(".talen button");
+    var delen = document.querySelectorAll("section.tekst");
+    function kies(t) {
+      knoppen.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-taal") === t ? "true" : "false"); });
+      delen.forEach(function (s) { s.hidden = s.getAttribute("data-taal") !== t; });
+      document.getElementById("titel").textContent = teksten[t][0];
+      document.getElementById("sub").textContent = teksten[t][1];
+      document.documentElement.lang = t;
+      try { localStorage.setItem("taal", t); } catch (e) {}
+    }
+    knoppen.forEach(function (b) { b.addEventListener("click", function () { kies(b.getAttribute("data-taal")); }); });
+    var start = null;
+    try { start = localStorage.getItem("taal"); } catch (e) {}
+    var q = new URLSearchParams(location.search).get("taal");
+    var nav = (navigator.language || "nl").slice(0, 2).toLowerCase();
+    start = q || start || (nav === "ar" ? "ar" : nav === "en" ? "en" : "nl");
+    if (!teksten[start]) start = "nl";
+    kies(start);
+  })();
+</script>
+</body>
+</html>
